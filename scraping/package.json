@@ -1,0 +1,25 @@
+{
+  "name": "fz-weissensee-scraper",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "scrape": "tsx src/scrape.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.2",
+    "firebase-admin": "^13.6.1",
+    "got": "^13.0.0",
+    "p-retry": "^6.2.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.12",
+    "playwright": "^1.48.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.2"
+  }
+}
